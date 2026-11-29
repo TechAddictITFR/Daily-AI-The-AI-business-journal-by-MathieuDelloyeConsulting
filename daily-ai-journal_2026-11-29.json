@@ -1,0 +1,466 @@
+{
+ "format": "v2",
+ "kind": "weekly",
+ "date": "2026-11-29",
+ "edition": "Daily AI — The week of 23–29 November 2026",
+ "title": "Daily AI — The week of 23–29 November 2026",
+ "publisher": "Mathieu Delloye Consulting",
+ "coverage": "23–29 November 2026",
+ "reading": "4 min",
+ "kicker": "The week in AI",
+ "headline": "The boss came back, the proof held",
+ "deck": "Nvidia rehires its founder, the Riemann proof meets its first critics, and cybersecurity signs its biggest deal ever.",
+ "intro": "Hello ☕ Here's my week in AI, in four minutes. Found it useful? Forward it to a colleague.",
+ "stories": [
+  {
+   "id": "jensen-back",
+   "section": "Chips",
+   "headline": "Jensen is back",
+   "parts": [
+    {
+     "label": "What happened",
+     "text": "On Monday, Nvidia's board unanimously reinstated Jensen Huang as CEO, eleven days after he stepped down. A week earlier, a source told CNBC the board wasn't even considering it. Interim CEO Colette Kress goes back to being CFO."
+    },
+    {
+     "label": "The market",
+     "text": "The stock jumped about 31% on Monday, its best day since 2003, adding close to $1 trillion in value. That's the price of one man, apparently."
+    },
+    {
+     "label": "The catch",
+     "text": "The board says its internal investigation will still run to the end, and its statement thanks “senior levels of the United States government” for their input. Governance purists will have noticed."
+    }
+   ],
+   "take": "Even a company worth trillions turns out to rest on one person. Ask yourself the same question this week: if your key person left tomorrow, who would run the show?",
+   "sources": [
+    {
+     "label": "Nvidia (23 Nov)",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+     "label": "CNBC (23 Nov)",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+    }
+   ],
+   "image": {
+    "src": "meme_29-11-2026_en.png",
+    "alt": "Homemade drawing in two panels. Left, 16 November, according to a CNBC source: Nvidia's board is not considering bringing Jensen back; a sad green chip labelled NVIDIA sheds a tear next to a leather jacket left on a coat stand. Right, 23 November, seven days later, Nvidia press release: the board votes unanimously to bring him back; the chip now wears the leather jacket and sunglasses, next to a rising arrow and +31%, the stock's jump that day."
+   }
+  },
+  {
+   "id": "riemann-week-two",
+   "section": "Science",
+   "headline": "Riemann, one week later",
+   "parts": [
+    {
+     "label": "Where we are",
+     "text": "The computer check still holds: the Lean and Mathlib communities say they have full confidence in Levent Alpöge's proof, made with Claude."
+    },
+    {
+     "label": "The problem",
+     "text": "Nobody can read it yet. According to Science, Alpöge says the AI-written explanation runs to more than 250,000 pages, and it hasn't been released."
+    },
+    {
+     "label": "The twist",
+     "text": "Within hours, other mathematicians rushed out a human-written proof, Nature reports, and, according to Scientific American, two leading mathematicians say a human may have found one months ago. The race for credit has started."
+    }
+   ],
+   "take": "Checked by a machine, understood by no one: that's a new situation, and not only in maths. When an AI gives you an answer nobody can explain, keep a human in the loop who can.",
+   "sources": [
+    {
+     "label": "Science",
+     "url": "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer"
+    },
+    {
+     "label": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03835-0"
+    },
+    {
+     "label": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/dueling-claims-of-riemann-hypothesis-proofs-emerge/"
+    }
+   ]
+  },
+  {
+   "id": "crowdstrike-zscaler",
+   "section": "Security",
+   "headline": "Cybersecurity's $43.9bn shopping trip",
+   "parts": [
+    {
+     "label": "The deal",
+     "text": "CrowdStrike is buying Zscaler in an all-stock deal worth about $43.9bn, a 34% premium. It's the biggest cybersecurity deal ever, and it should close between August 2027 and January 2028."
+    },
+    {
+     "label": "Why now",
+     "text": "CNBC frames it as the answer to AI-powered attacks. On Tuesday, the UK's cyber agency said AI-assisted attacks have risen sharply since September."
+    },
+    {
+     "label": "The good news",
+     "text": "According to the agency, none of the flaws exploited were new: exposed passwords, missing logins, bad settings. AI just finds them in minutes instead of years."
+    }
+   ],
+   "take": "The giants buy each other; the attackers buy nothing, they use your old passwords. This week, the best AI security budget for a small business costs zero: delete old accounts and turn on two-step login.",
+   "sources": [
+    {
+     "label": "CrowdStrike (23 Nov)",
+     "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
+    },
+    {
+     "label": "CNBC (23 Nov)",
+     "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html"
+    },
+    {
+     "label": "TechCrunch (24 Nov)",
+     "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
+    }
+   ]
+  }
+ ],
+ "number": {
+  "value": "1 million",
+  "label": "AI data-center satellites the FCC now allows SpaceX to launch",
+  "text": "On 25 November, the US regulator gave conditional approval to SpaceX's “Starmind” plan: the first US green light for data centers in orbit. It's a ceiling, not a promise, and SpaceX still owes the FCC more plans on space debris.",
+  "source": {
+   "label": "CNN (26 Nov)",
+   "url": "https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl"
+  }
+ },
+ "question": "Would you let ChatGPT take payment from your customers?",
+ "express": [
+  {
+   "emoji": "🛒",
+   "headline": "Shopify switches on ChatGPT checkout by default for eligible stores selling to US customers.",
+   "source": "Shopify Community",
+   "url": "https://community.shopify.com/t/chatgpt-can-now-check-out-your-products-for-shoppers-and-its-on-by-default-for-many-stores/722140"
+  },
+  {
+   "emoji": "🤖",
+   "headline": "Sierra, which builds customer-service AI agents, raises $1.75bn at a $30bn valuation, double what it was in May.",
+   "source": "Yahoo Finance",
+   "url": "https://sg.finance.yahoo.com/news/salesforce-ex-ceos-ai-startup-185502748.html"
+  },
+  {
+   "emoji": "🏦",
+   "headline": "The Bank of England calls AI financing “complex, circular and opaque”, and a risk to financial stability.",
+   "source": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+  },
+  {
+   "emoji": "🩺",
+   "headline": "The NHS starts EDITH, a trial of AI in breast screening for about 700,000 women.",
+   "source": "Clinical Services Journal",
+   "url": "https://www.clinicalservicesjournal.com/story/53251/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial"
+  },
+  {
+   "emoji": "📈",
+   "headline": "AI stocks bounce back: Monday was the Nasdaq's best day since April 2025.",
+   "source": "Fox Business",
+   "url": "https://www.foxbusiness.com/markets/stocks-november-23-2026"
+  }
+ ],
+ "wtf": {
+  "headline": "Your chats, going once, going twice…",
+  "text": "Character.AI, now in bankruptcy, wants to auction the chat histories of about 21 million US accounts, more than 2 million of them children's, on 1 December. 42 state attorneys general are trying to stop it. Small detail: its own privacy policy promised “we do not sell personal information for monetary consideration”.",
+  "sources": [
+   {
+    "label": "Minnesota Attorney General",
+    "url": "https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp"
+   },
+   {
+    "label": "Engadget",
+    "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/"
+   }
+  ]
+ },
+ "weather": [
+  {
+   "icon": "⛅",
+   "title": "AI stocks",
+   "level": 6,
+   "text": "Mixed: a big rebound week, but nobody can promise it will last."
+  },
+  {
+   "icon": "⛈️",
+   "title": "Cybersecurity",
+   "level": 2,
+   "text": "Stormy: AI-assisted attacks are up, and old passwords are the open door."
+  },
+  {
+   "icon": "☀️",
+   "title": "AI in science",
+   "level": 8,
+   "text": "Sunny: a proof the machines can check. Humans still have homework."
+  }
+ ],
+ "monday": [
+  "Name a back-up for every key person and every key AI tool in your company.",
+  "Turn on two-step login and delete old accounts on anything open to the internet.",
+  "If you sell on Shopify, decide whether ChatGPT checkout stays on. It's on by default."
+ ],
+ "quiz": {
+  "q": "How long was Jensen Huang away from Nvidia's CEO job?",
+  "options": [
+   "4 days",
+   "11 days",
+   "3 months"
+  ],
+  "answer": 1,
+  "explain": "11 days: he stepped down on 12 November and was reinstated on 23 November."
+ },
+ "signoff": "Have a great week! Mathieu",
+ "i18n": {
+  "fr": {
+   "title": "Daily AI — La semaine du 23 au 29 novembre 2026",
+   "coverage": "23–29 novembre 2026",
+   "kicker": "La semaine de l’IA",
+   "headline": "Le patron revient, la preuve tient",
+   "deck": "Nvidia reprend son fondateur, la preuve de Riemann rencontre ses premiers sceptiques, et la cybersécurité signe le plus gros rachat de son histoire.",
+   "intro": "Bonjour ☕ Voici ma semaine de l’IA, en quatre minutes. Utile ? Transférez-la à un collègue.",
+   "stories": [
+    {
+     "section": "Puces",
+     "headline": "Jensen est de retour",
+     "parts": [
+      {
+       "label": "Ce qui s’est passé",
+       "text": "Lundi, le conseil d’administration de Nvidia a réintégré Jensen Huang comme PDG, à l’unanimité, onze jours après sa démission. Une semaine plus tôt, une source assurait à CNBC que le conseil n’y pensait même pas. Colette Kress, PDG par intérim, redevient directrice financière."
+      },
+      {
+       "label": "Le marché",
+       "text": "L’action a bondi d’environ 31 % lundi, sa meilleure séance depuis 2003, soit près de 1 000 milliards de dollars de valeur en plus. C’est le prix d’un homme, visiblement."
+      },
+      {
+       "label": "Le hic",
+       "text": "Le conseil précise que son enquête interne ira à son terme, et son communiqué remercie les « plus hauts niveaux du gouvernement américain » pour leurs avis. Les puristes de la gouvernance auront noté."
+      }
+     ],
+     "take": "Même une entreprise qui vaut des milliers de milliards repose sur une seule personne. Posez-vous la question cette semaine : si votre personne clé partait demain, qui tiendrait la boutique ?",
+     "image": {
+      "src": "meme_29-11-2026_fr.png",
+      "alt": "Dessin maison en deux cases. À gauche, 16 novembre, selon une source de CNBC : le conseil de Nvidia n’envisage pas de reprendre Jensen ; une puce verte marquée NVIDIA pleure à côté d’un blouson de cuir resté sur un portemanteau. À droite, 23 novembre, sept jours plus tard, communiqué de Nvidia : le conseil vote son retour à l’unanimité ; la puce porte le blouson et des lunettes noires, à côté d’une flèche qui monte et de +31 %, la hausse de l’action ce jour-là."
+     }
+    },
+    {
+     "section": "Science",
+     "headline": "Riemann, une semaine après",
+     "parts": [
+      {
+       "label": "Où on en est",
+       "text": "La vérification par ordinateur tient toujours : les communautés Lean et Mathlib se disent pleinement confiantes dans la preuve de Levent Alpöge, obtenue avec Claude."
+      },
+      {
+       "label": "Le problème",
+       "text": "Personne ne peut encore la lire. Selon Science, Alpöge affirme que l’explication écrite par l’IA dépasse 250 000 pages, et elle n’a pas été publiée."
+      },
+      {
+       "label": "Le rebondissement",
+       "text": "En quelques heures, d’autres mathématiciens ont publié une preuve écrite par des humains, rapporte Nature, et, selon Scientific American, deux mathématiciens de premier plan estiment qu’un humain l’avait peut-être trouvée il y a des mois. La course au mérite est lancée."
+      }
+     ],
+     "take": "Vérifiée par une machine, comprise par personne : c’est une situation nouvelle, et pas seulement en maths. Quand une IA vous donne une réponse que personne ne sait expliquer, gardez dans la boucle un humain qui le peut."
+    },
+    {
+     "section": "Sécurité",
+     "headline": "43,9 Md$ : la cyber fait ses courses",
+     "parts": [
+      {
+       "label": "Le rachat",
+       "text": "CrowdStrike rachète Zscaler en actions pour environ 43,9 Md$, avec une prime de 34 %. C’est le plus gros rachat de l’histoire de la cybersécurité, à finaliser entre août 2027 et janvier 2028."
+      },
+      {
+       "label": "Pourquoi maintenant",
+       "text": "CNBC y voit une réponse aux attaques dopées à l’IA. Mardi, l’agence britannique de cybersécurité a signalé une forte hausse des attaques assistées par IA depuis septembre."
+      },
+      {
+       "label": "La bonne nouvelle",
+       "text": "Selon l’agence, aucune des failles exploitées n’était nouvelle : mots de passe exposés, accès sans authentification, mauvais réglages. L’IA les trouve simplement en minutes au lieu d’années."
+      }
+     ],
+     "take": "Les géants se rachètent entre eux ; les attaquants, eux, n’achètent rien, ils utilisent vos vieux mots de passe. Cette semaine, le meilleur budget sécurité IA d’une PME coûte zéro : supprimez les vieux comptes et activez la double authentification."
+    }
+   ],
+   "number": {
+    "value": "1 million",
+    "label": "de satellites-data centers IA que la FCC autorise désormais SpaceX à lancer",
+    "text": "Le 25 novembre, le régulateur américain a approuvé sous conditions le projet « Starmind » de SpaceX : le premier feu vert américain à des data centers en orbite. C’est un plafond, pas une promesse, et SpaceX doit encore fournir à la FCC des plans sur les débris spatiaux."
+   },
+   "question": "Laisseriez-vous ChatGPT encaisser vos clients ?",
+   "express": [
+    {
+     "headline": "Shopify active par défaut le paiement dans ChatGPT pour les boutiques éligibles qui vendent aux États-Unis."
+    },
+    {
+     "headline": "Sierra, qui crée des agents IA de service client, lève 1,75 Md$ sur une valorisation de 30 Md$, le double de mai."
+    },
+    {
+     "headline": "La Banque d’Angleterre juge le financement de l’IA « complexe, circulaire et opaque », et risqué pour la stabilité financière."
+    },
+    {
+     "headline": "Le NHS lance EDITH, un essai de l’IA dans le dépistage du cancer du sein auprès d’environ 700 000 femmes."
+    },
+    {
+     "headline": "Les valeurs IA rebondissent : lundi, le Nasdaq a vécu sa meilleure séance depuis avril 2025."
+    }
+   ],
+   "wtf": {
+    "headline": "Vos conversations, adjugé, vendu…",
+    "text": "Character.AI, désormais en faillite, veut vendre aux enchères le 1er décembre l’historique des conversations d’environ 21 millions de comptes américains, dont plus de 2 millions d’enfants. 42 procureurs généraux tentent de l’en empêcher. Petit détail : sa propre politique de confidentialité promettait « nous ne vendons pas de données personnelles contre rémunération »."
+   },
+   "weather": [
+    {
+     "title": "Les actions de l’IA",
+     "text": "Variable : une grosse semaine de rebond, mais personne ne peut promettre qu’il durera."
+    },
+    {
+     "title": "La cybersécurité",
+     "text": "Orageux : les attaques assistées par IA augmentent, et les vieux mots de passe sont la porte d’entrée."
+    },
+    {
+     "title": "L’IA dans la science",
+     "text": "Ensoleillé : une preuve que les machines savent vérifier. Les humains ont encore des devoirs."
+    }
+   ],
+   "monday": [
+    "Désignez un remplaçant pour chaque personne clé et chaque outil d’IA clé de votre entreprise.",
+    "Activez la double authentification et supprimez les vieux comptes sur tout ce qui est ouvert sur Internet.",
+    "Si vous vendez sur Shopify, décidez si le paiement dans ChatGPT reste activé. Il l’est par défaut."
+   ],
+   "quiz": {
+    "q": "Combien de temps Jensen Huang a-t-il quitté son poste de PDG de Nvidia ?",
+    "options": [
+     "4 jours",
+     "11 jours",
+     "3 mois"
+    ],
+    "explain": "11 jours : il a démissionné le 12 novembre et a été réintégré le 23 novembre."
+   },
+   "signoff": "Bonne semaine ! Mathieu"
+  },
+  "it": {
+   "title": "Daily AI — La settimana dal 23 al 29 novembre 2026",
+   "coverage": "23–29 novembre 2026",
+   "kicker": "La settimana dell’IA",
+   "headline": "Torna il capo, la prova regge",
+   "deck": "Nvidia riprende il suo fondatore, la dimostrazione di Riemann incontra i primi scettici e la cybersicurezza firma la più grande acquisizione della sua storia.",
+   "intro": "Buongiorno ☕ Ecco la mia settimana dell’IA, in quattro minuti. Utile? Inoltratela a un collega.",
+   "stories": [
+    {
+     "section": "Chip",
+     "headline": "Jensen è tornato",
+     "parts": [
+      {
+       "label": "Cosa è successo",
+       "text": "Lunedì il consiglio di Nvidia ha reintegrato all’unanimità Jensen Huang come amministratore delegato, undici giorni dopo le sue dimissioni. Una settimana prima una fonte diceva a CNBC che il consiglio non ci pensava nemmeno. Colette Kress, CEO ad interim, torna a fare la direttrice finanziaria."
+      },
+      {
+       "label": "Il mercato",
+       "text": "Lunedì il titolo è salito di circa il 31%, la sua miglior seduta dal 2003, con quasi 1.000 miliardi di dollari di valore in più. A quanto pare, è il prezzo di un uomo."
+      },
+      {
+       "label": "Il problema",
+       "text": "Il consiglio precisa che l’indagine interna andrà fino in fondo, e il suo comunicato ringrazia i «più alti livelli del governo degli Stati Uniti» per i loro pareri. I puristi della governance l’avranno notato."
+      }
+     ],
+     "take": "Anche un’azienda da migliaia di miliardi poggia su una sola persona. Fatevi la stessa domanda questa settimana: se la vostra persona chiave se ne andasse domani, chi manderebbe avanti l’azienda?",
+     "image": {
+      "src": "meme_29-11-2026_it.png",
+      "alt": "Disegno fatto in casa in due riquadri. A sinistra, 16 novembre, secondo una fonte di CNBC: il consiglio di Nvidia non pensa di riprendere Jensen; un chip verde con la scritta NVIDIA piange accanto a un giubbotto di pelle lasciato su un attaccapanni. A destra, 23 novembre, sette giorni dopo, comunicato di Nvidia: il consiglio vota all’unanimità il suo ritorno; il chip indossa il giubbotto e occhiali da sole, accanto a una freccia che sale e a +31%, il rialzo del titolo quel giorno."
+     }
+    },
+    {
+     "section": "Scienza",
+     "headline": "Riemann, una settimana dopo",
+     "parts": [
+      {
+       "label": "A che punto siamo",
+       "text": "La verifica al computer regge ancora: le comunità Lean e Mathlib si dicono pienamente fiduciose nella dimostrazione di Levent Alpöge, ottenuta con Claude."
+      },
+      {
+       "label": "Il problema",
+       "text": "Nessuno può ancora leggerla. Secondo Science, Alpöge dice che la spiegazione scritta dall’IA supera le 250.000 pagine, e non è stata pubblicata."
+      },
+      {
+       "label": "Il colpo di scena",
+       "text": "In poche ore altri matematici hanno pubblicato una dimostrazione scritta da umani, riferisce Nature, e, secondo Scientific American, due matematici di primo piano sostengono che un umano potrebbe averla trovata mesi fa. La corsa al merito è partita."
+      }
+     ],
+     "take": "Verificata da una macchina, capita da nessuno: è una situazione nuova, e non solo in matematica. Quando un’IA vi dà una risposta che nessuno sa spiegare, tenete nel giro un umano che sappia farlo."
+    },
+    {
+     "section": "Sicurezza",
+     "headline": "43,9 miliardi: la cyber fa shopping",
+     "parts": [
+      {
+       "label": "L’affare",
+       "text": "CrowdStrike compra Zscaler in azioni per circa 43,9 miliardi di dollari, con un premio del 34%. È la più grande acquisizione della storia della cybersicurezza, da chiudere tra agosto 2027 e gennaio 2028."
+      },
+      {
+       "label": "Perché ora",
+       "text": "Per CNBC è una risposta agli attacchi potenziati dall’IA. Martedì l’agenzia britannica per la cybersicurezza ha segnalato un forte aumento degli attacchi assistiti dall’IA da settembre."
+      },
+      {
+       "label": "La buona notizia",
+       "text": "Secondo l’agenzia, nessuna delle falle sfruttate era nuova: password esposte, accessi senza autenticazione, impostazioni sbagliate. L’IA le trova semplicemente in minuti invece che in anni."
+      }
+     ],
+     "take": "I giganti si comprano tra loro; gli attaccanti non comprano niente, usano le vostre vecchie password. Questa settimana il miglior budget di sicurezza IA per una PMI costa zero: cancellate i vecchi account e attivate l’autenticazione a due fattori."
+    }
+   ],
+   "number": {
+    "value": "1 milione",
+    "label": "di satelliti-data center IA che la FCC ora consente a SpaceX di lanciare",
+    "text": "Il 25 novembre il regolatore americano ha approvato con condizioni il progetto «Starmind» di SpaceX: il primo via libera statunitense a data center in orbita. È un tetto, non una promessa, e SpaceX deve ancora presentare alla FCC piani sui detriti spaziali."
+   },
+   "question": "Lascereste che ChatGPT incassi i pagamenti dei vostri clienti?",
+   "express": [
+    {
+     "headline": "Shopify attiva di default il pagamento dentro ChatGPT per i negozi idonei che vendono negli Stati Uniti."
+    },
+    {
+     "headline": "Sierra, che crea agenti IA per il servizio clienti, raccoglie 1,75 miliardi a una valutazione di 30 miliardi, il doppio di maggio."
+    },
+    {
+     "headline": "La Banca d’Inghilterra definisce il finanziamento dell’IA «complesso, circolare e opaco», e un rischio per la stabilità finanziaria."
+    },
+    {
+     "headline": "Il servizio sanitario inglese avvia EDITH, una sperimentazione dell’IA nello screening del tumore al seno su circa 700.000 donne."
+    },
+    {
+     "headline": "I titoli IA rimbalzano: lunedì il Nasdaq ha vissuto la sua miglior seduta da aprile 2025."
+    }
+   ],
+   "wtf": {
+    "headline": "Le vostre chat, aggiudicate…",
+    "text": "Character.AI, ora in fallimento, vuole mettere all’asta il 1° dicembre la cronologia delle chat di circa 21 milioni di account americani, di cui oltre 2 milioni di bambini. 42 procuratori generali stanno cercando di impedirlo. Piccolo dettaglio: la sua stessa informativa sulla privacy prometteva «non vendiamo dati personali in cambio di denaro»."
+   },
+   "weather": [
+    {
+     "title": "I titoli dell’IA",
+     "text": "Variabile: una grande settimana di rimbalzo, ma nessuno può promettere che durerà."
+    },
+    {
+     "title": "La cybersicurezza",
+     "text": "Temporale: gli attacchi assistiti dall’IA aumentano, e le vecchie password sono la porta d’ingresso."
+    },
+    {
+     "title": "L’IA nella scienza",
+     "text": "Sereno: una dimostrazione che le macchine sanno verificare. Gli umani hanno ancora i compiti da fare."
+    }
+   ],
+   "monday": [
+    "Nominate un sostituto per ogni persona chiave e ogni strumento di IA chiave della vostra azienda.",
+    "Attivate l’autenticazione a due fattori e cancellate i vecchi account su tutto ciò che è esposto su Internet.",
+    "Se vendete su Shopify, decidete se il pagamento in ChatGPT resta attivo. Lo è di default."
+   ],
+   "quiz": {
+    "q": "Per quanto tempo Jensen Huang ha lasciato la guida di Nvidia?",
+    "options": [
+     "4 giorni",
+     "11 giorni",
+     "3 mesi"
+    ],
+    "explain": "11 giorni: si è dimesso il 12 novembre ed è stato reintegrato il 23 novembre."
+   },
+   "signoff": "Buona settimana! Mathieu"
+  }
+ }
+}
