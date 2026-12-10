@@ -1,0 +1,466 @@
+{
+ "format": "v2",
+ "kind": "weekly",
+ "date": "2026-12-10",
+ "edition": "Daily AI — 30 November to 10 December 2026",
+ "title": "Daily AI — 30 November to 10 December 2026",
+ "publisher": "Mathieu Delloye Consulting",
+ "coverage": "30 November – 10 December 2026",
+ "reading": "4 min",
+ "kicker": "Ten days in AI",
+ "headline": "Nvidia handed in its homework",
+ "deck": "Nvidia's report arrives late and brings three investigations, Claude rattles tomorrow's encryption, and OpenAI reportedly misses a target.",
+ "intro": "Hello ☕ Here are my last ten days in AI, in four minutes. Found it useful? Forward it to a colleague.",
+ "stories": [
+  {
+   "id": "nvidia-ten-days",
+   "section": "Chips",
+   "headline": "Nvidia's longest ten days",
+   "parts": [
+    {
+     "label": "What happened",
+     "text": "On 1 December, Jensen Huang spent about 11 hours answering House investigators behind closed doors. According to the transcript, he said “I don't know” or “I don't recall” 260 times. On 3 December, senators questioned him in public about Nvidia chips reaching China."
+    },
+    {
+     "label": "The late homework",
+     "text": "On 4 December, Nvidia told the SEC its quarterly report would be late, citing weak internal controls, starting with the “tone at the top”. The stock fell 7.8% that day."
+    },
+    {
+     "label": "What the report says",
+     "text": "Filed on 9 December, it confirms that the SEC, the Justice Department and the Commerce Department are investigating, including export controls and the CEO's conduct. The stock still rose about 2% after hours: relief that it wasn't worse."
+    }
+   ],
+   "take": "Your clients and your bank judge you on your paperwork too. If one person decides, signs and checks everything in your company, add a second pair of eyes this month.",
+   "sources": [
+    {
+     "label": "CNBC (9 Dec)",
+     "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
+    {
+     "label": "Nvidia notice to the SEC (4 Dec)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+     "label": "ABC News (transcript)",
+     "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086"
+    }
+   ],
+   "image": {
+    "src": "meme_10-12-2026_en.png",
+    "alt": "Homemade drawing in two panels. Left, 4 December, Nvidia notice to the SEC: Nvidia tells the SEC its quarterly report will be late; a worried green chip labelled NVIDIA, a calendar with the 4 circled in red, a blank sheet marked Q3 REPORT with a question mark, and a falling arrow with −7.8%, the stock's drop that day. Right, 9 December, five days later, Nvidia 10-Q via CNBC: report handed in, three US agencies are reading it; the chip smiles nervously next to a report stamped FILED, three magnifying glasses look on, with the words 3 investigations and +2%, the after-hours move."
+   }
+  },
+  {
+   "id": "claude-lattice-nsa",
+   "section": "Security",
+   "headline": "Claude rattles tomorrow's locks",
+   "parts": [
+    {
+     "label": "What happened",
+     "text": "On 30 November, Anthropic published four papers by an unreleased Claude model on “lattices”, the maths behind the new encryption meant to resist quantum computers. One describes a theoretical quantum attack on part of it."
+    },
+    {
+     "label": "The reaction",
+     "text": "Two days later, the NSA told US national security systems to speed up their move to quantum-safe encryption. Amazon, Apple, Google, Microsoft, OpenAI and others published a joint statement saying the same."
+    },
+    {
+     "label": "Don't panic",
+     "text": "The US agencies say there is no “immediate and widespread threat”, and no key in use today is at risk: the attack is impractical at real sizes."
+    }
+   ],
+   "take": "You don't need to understand lattices. You need one sentence from your IT provider: when do we switch to post-quantum encryption, and what does it cost?",
+   "sources": [
+    {
+     "label": "Fortune (2 Dec)",
+     "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+    },
+    {
+     "label": "CNBC (3 Dec)",
+     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/"
+    }
+   ]
+  },
+  {
+   "id": "openai-target",
+   "section": "Markets",
+   "headline": "OpenAI misses a target, reportedly",
+   "parts": [
+    {
+     "label": "The report",
+     "text": "According to the Wall Street Journal, citing people familiar with the matter, OpenAI ended November at about $50bn in annualized revenue, nearly 20% below its internal target. Reasons given: a quiet debut for GPT-6.2 and a funding round cut to $20bn from $30bn."
+    },
+    {
+     "label": "The market",
+     "text": "On 4 December the Nasdaq lost about 2.4%, with chipmakers and cloud renters hit hardest. Rival Anthropic's shares closed higher."
+    },
+    {
+     "label": "The nuance",
+     "text": "OpenAI hasn't confirmed, and $50bn a year is still huge. It's a slowdown, not a collapse."
+    }
+   ],
+   "take": "Even the leader can stall. Don't tie your business to one AI supplier: keep your prompts, files and data in a form you can move.",
+   "sources": [
+    {
+     "label": "CNBC (4 Dec)",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+     "label": "Yahoo Finance (4 Dec)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    }
+   ]
+  }
+ ],
+ "number": {
+  "value": "$22.3bn",
+  "label": "of AI chips sold by Broadcom in one quarter",
+  "text": "Up 245% in a year, according to the company's results on 10 December, and it expects $26bn next quarter. While Nvidia was busy with paperwork, the chips Broadcom designs for Google and others kept selling.",
+  "source": {
+   "label": "Broadcom (10 Dec)",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  }
+ },
+ "question": "Does your company depend on a single AI supplier?",
+ "express": [
+  {
+   "emoji": "💻",
+   "headline": "Cognition, maker of the coding agent Devin, raises over $3bn at a $78bn valuation, three times its value in May.",
+   "source": "Cognition",
+   "url": "https://cognition.com/blog/cognition-at-78b"
+  },
+  {
+   "emoji": "📦",
+   "headline": "Amazon releases Ergo, its first open-weight AI model, built for coding and agents.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+  },
+  {
+   "emoji": "📰",
+   "headline": "The New York Times sues SpaceX's AI unit, saying Grok was trained on millions of its articles.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+  },
+  {
+   "emoji": "⚖️",
+   "headline": "Microsoft's president Brad Smith says AI is “slipping beyond our control” and asks Congress for a safety law by mid-2027.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/09/microsoft-brad-smith-ai-safety-regulation-nuclear-power-private-companies/"
+  },
+  {
+   "emoji": "🧸",
+   "headline": "Amazon pulls most AI chatbot toys from its store and makes sellers get approval first.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/tech/tech-news/amazon-tightens-ai-toy-rules-nbc-news-tests-rcna612342"
+  }
+ ],
+ "wtf": {
+  "headline": "Sold: one app, chats included",
+  "text": "Remember Character.AI's auction? It happened. A buyer called Smirks and Pangs (yes, really) won the app, and users' chat histories go with it, for $24.7m according to the court notice, or “more than $32m” according to the company. Disney paid $20m for a licence. Minors' accounts are excluded, and a judge still has to approve, now on 14–15 December.",
+  "sources": [
+   {
+    "label": "PPC Land",
+    "url": "https://ppc.land/smirks-and-pangs-wins-character-ai-auction-for-app-and-chats-at-24-7m/"
+   },
+   {
+    "label": "Forbes (3 Dec)",
+    "url": "https://www.forbes.com/sites/larsdaniel/2026/12/03/is-characterai-selling-your-data-what-the-sale-means-for-your-chats/"
+   }
+  ]
+ },
+ "weather": [
+  {
+   "icon": "⛈️",
+   "title": "AI stocks",
+   "level": 3,
+   "text": "Stormy: one press report about OpenAI was enough to sink the Nasdaq for a day."
+  },
+  {
+   "icon": "⛅",
+   "title": "Encryption",
+   "level": 5,
+   "text": "Cloudy: no danger today, but the upgrade is now on everyone's to-do list."
+  },
+  {
+   "icon": "☀️",
+   "title": "AI chips beyond Nvidia",
+   "level": 8,
+   "text": "Sunny: Broadcom sells, Amazon pushes its own chips, buyers have options."
+  }
+ ],
+ "monday": [
+  "Ask your IT provider when you move to post-quantum encryption, and at what cost.",
+  "List your AI tools and pick a back-up supplier for the one you use most.",
+  "Shopping for Christmas? Skip toys with a built-in AI chatbot for young children."
+ ],
+ "quiz": {
+  "q": "How many US agencies are investigating Nvidia, according to its own report?",
+  "options": [
+   "1",
+   "3",
+   "7"
+  ],
+  "answer": 1,
+  "explain": "3: the SEC, the Justice Department and the Commerce Department, according to the report filed on 9 December."
+ },
+ "signoff": "Have a great week! Mathieu",
+ "i18n": {
+  "fr": {
+   "title": "Daily AI — Du 30 novembre au 10 décembre 2026",
+   "coverage": "30 novembre – 10 décembre 2026",
+   "kicker": "Dix jours d’IA",
+   "headline": "Nvidia a rendu ses devoirs",
+   "deck": "Le rapport de Nvidia arrive en retard avec trois enquêtes, Claude ébranle le chiffrement de demain, et OpenAI raterait un objectif.",
+   "intro": "Bonjour ☕ Voici mes dix derniers jours d’IA, en quatre minutes. Utile ? Transférez-la à un collègue.",
+   "stories": [
+    {
+     "section": "Puces",
+     "headline": "Les dix jours les plus longs de Nvidia",
+     "parts": [
+      {
+       "label": "Ce qui s’est passé",
+       "text": "Le 1er décembre, Jensen Huang a répondu pendant environ 11 heures aux enquêteurs de la Chambre, à huis clos. Selon la transcription, il a dit « je ne sais pas » ou « je ne me souviens pas » 260 fois. Le 3 décembre, des sénateurs l’ont interrogé en public sur les puces Nvidia arrivées en Chine."
+      },
+      {
+       "label": "Le devoir en retard",
+       "text": "Le 4 décembre, Nvidia a prévenu la SEC que son rapport trimestriel serait en retard, à cause de faiblesses de contrôle interne, à commencer par « le ton donné par la direction ». L’action a perdu 7,8 % ce jour-là."
+      },
+      {
+       "label": "Ce que dit le rapport",
+       "text": "Déposé le 9 décembre, il confirme que la SEC, le ministère de la Justice et celui du Commerce enquêtent, notamment sur les exportations et la conduite du PDG. L’action a pourtant gagné environ 2 % hors séance : soulagement que ce ne soit pas pire."
+      }
+     ],
+     "take": "Vos clients et votre banque vous jugent aussi sur vos papiers. Si une seule personne décide, signe et contrôle tout dans votre entreprise, ajoutez un deuxième regard ce mois-ci.",
+     "image": {
+      "src": "meme_10-12-2026_fr.png",
+      "alt": "Dessin maison en deux cases. À gauche, 4 décembre, avis de Nvidia à la SEC : Nvidia prévient la SEC que son rapport trimestriel sera en retard ; une puce verte inquiète marquée NVIDIA, un calendrier avec le 4 entouré de rouge, une feuille blanche marquée RAPPORT T3 avec un point d’interrogation, et une flèche qui descend avec −7,8 %, la baisse de l’action ce jour-là. À droite, 9 décembre, cinq jours plus tard, rapport 10-Q de Nvidia via CNBC : rapport rendu, trois administrations américaines le lisent ; la puce sourit nerveusement à côté d’un rapport tamponné DÉPOSÉ, trois loupes l’observent, avec les mots 3 enquêtes et +2 %, la hausse hors séance."
+     }
+    },
+    {
+     "section": "Sécurité",
+     "headline": "Claude secoue les serrures de demain",
+     "parts": [
+      {
+       "label": "Ce qui s’est passé",
+       "text": "Le 30 novembre, Anthropic a publié quatre articles signés d’un modèle Claude non commercialisé sur les « réseaux euclidiens », les maths du nouveau chiffrement censé résister aux ordinateurs quantiques. L’un décrit une attaque quantique théorique contre une partie de ce chiffrement."
+      },
+      {
+       "label": "La réaction",
+       "text": "Deux jours plus tard, la NSA a demandé aux systèmes de sécurité nationale américains d’accélérer leur passage au chiffrement résistant au quantique. Amazon, Apple, Google, Microsoft, OpenAI et d’autres ont publié une déclaration commune dans le même sens."
+      },
+      {
+       "label": "Pas de panique",
+       "text": "Les agences américaines parlent d’une menace ni « immédiate » ni « généralisée », et aucune clé utilisée aujourd’hui n’est en danger : l’attaque est irréalisable aux tailles réelles."
+      }
+     ],
+     "take": "Inutile de comprendre les réseaux euclidiens. Il vous faut une phrase de votre prestataire informatique : quand passons-nous au chiffrement post-quantique, et combien ça coûte ?"
+    },
+    {
+     "section": "Marchés",
+     "headline": "OpenAI raterait un objectif",
+     "parts": [
+      {
+       "label": "L’info",
+       "text": "Selon le Wall Street Journal, qui cite des sources proches du dossier, OpenAI a fini novembre à environ 50 Md$ de revenu annualisé, près de 20 % sous son objectif interne. Raisons avancées : des débuts discrets pour GPT-6.2 et une levée de fonds ramenée de 30 à 20 Md$."
+      },
+      {
+       "label": "Le marché",
+       "text": "Le 4 décembre, le Nasdaq a perdu environ 2,4 %, surtout les fabricants de puces et les loueurs de calcul. L’action du concurrent Anthropic, elle, a fini en hausse."
+      },
+      {
+       "label": "La nuance",
+       "text": "OpenAI n’a pas confirmé, et 50 Md$ par an, cela reste énorme. C’est un ralentissement, pas un effondrement."
+      }
+     ],
+     "take": "Même le leader peut caler. Ne liez pas votre entreprise à un seul fournisseur d’IA : gardez vos consignes, fichiers et données sous une forme que vous pouvez déménager."
+    }
+   ],
+   "number": {
+    "value": "22,3 Md$",
+    "label": "de puces IA vendues par Broadcom en un trimestre",
+    "text": "En hausse de 245 % sur un an, selon les résultats publiés par l’entreprise le 10 décembre, qui prévoit 26 Md$ au trimestre suivant. Pendant que Nvidia remplissait ses papiers, les puces que Broadcom conçoit pour Google et d’autres continuaient de se vendre."
+   },
+   "question": "Votre entreprise dépend-elle d’un seul fournisseur d’IA ?",
+   "express": [
+    {
+     "headline": "Cognition, qui fait l’agent de code Devin, lève plus de 3 Md$ sur une valorisation de 78 Md$, le triple de mai."
+    },
+    {
+     "headline": "Amazon sort Ergo, son premier modèle d’IA à poids ouverts, conçu pour le code et les agents."
+    },
+    {
+     "headline": "Le New York Times poursuit l’unité IA de SpaceX : selon lui, Grok a été entraîné sur des millions de ses articles."
+    },
+    {
+     "headline": "Brad Smith, président de Microsoft, estime que l’IA « nous échappe » et demande au Congrès une loi de sécurité d’ici mi-2027."
+    },
+    {
+     "headline": "Amazon retire la plupart des jouets à chatbot IA de son site et impose une validation préalable aux vendeurs."
+    }
+   ],
+   "wtf": {
+    "headline": "Vendu : une appli, conversations comprises",
+    "text": "Vous vous souvenez des enchères de Character.AI ? Elles ont eu lieu. Un acheteur nommé Smirks and Pangs (« Sourires et Pincements », si si) a remporté l’appli, et l’historique des conversations part avec, pour 24,7 M$ selon l’avis du tribunal, ou « plus de 32 M$ » selon l’entreprise. Disney a payé 20 M$ pour une licence. Les comptes de mineurs sont exclus, et un juge doit encore valider, désormais les 14 et 15 décembre."
+   },
+   "weather": [
+    {
+     "title": "Les actions de l’IA",
+     "text": "Orageux : un seul article de presse sur OpenAI a suffi à faire plonger le Nasdaq pour une journée."
+    },
+    {
+     "title": "Le chiffrement",
+     "text": "Nuageux : aucun danger aujourd’hui, mais la mise à niveau est désormais sur toutes les listes."
+    },
+    {
+     "title": "Les puces IA hors Nvidia",
+     "text": "Ensoleillé : Broadcom vend, Amazon pousse ses propres puces, les acheteurs ont le choix."
+    }
+   ],
+   "monday": [
+    "Demandez à votre prestataire informatique quand vous passez au chiffrement post-quantique, et à quel prix.",
+    "Listez vos outils d’IA et choisissez un fournisseur de secours pour celui que vous utilisez le plus.",
+    "Achats de Noël ? Évitez les jouets à chatbot IA intégré pour les jeunes enfants."
+   ],
+   "quiz": {
+    "q": "Combien d’administrations américaines enquêtent sur Nvidia, selon son propre rapport ?",
+    "options": [
+     "1",
+     "3",
+     "7"
+    ],
+    "explain": "3 : la SEC, le ministère de la Justice et celui du Commerce, selon le rapport déposé le 9 décembre."
+   },
+   "signoff": "Bonne semaine ! Mathieu"
+  },
+  "it": {
+   "title": "Daily AI — Dal 30 novembre al 10 dicembre 2026",
+   "coverage": "30 novembre – 10 dicembre 2026",
+   "kicker": "Dieci giorni di IA",
+   "headline": "Nvidia ha consegnato i compiti",
+   "deck": "La relazione di Nvidia arriva in ritardo con tre indagini, Claude scuote la crittografia di domani e OpenAI avrebbe mancato un obiettivo.",
+   "intro": "Buongiorno ☕ Ecco i miei ultimi dieci giorni di IA, in quattro minuti. Utile? Inoltratela a un collega.",
+   "stories": [
+    {
+     "section": "Chip",
+     "headline": "I dieci giorni più lunghi di Nvidia",
+     "parts": [
+      {
+       "label": "Cosa è successo",
+       "text": "Il 1° dicembre Jensen Huang ha risposto per circa 11 ore agli investigatori della Camera, a porte chiuse. Secondo la trascrizione, ha detto «non lo so» o «non ricordo» 260 volte. Il 3 dicembre alcuni senatori lo hanno interrogato in pubblico sui chip Nvidia arrivati in Cina."
+      },
+      {
+       "label": "Il compito in ritardo",
+       "text": "Il 4 dicembre Nvidia ha avvisato la SEC che la relazione trimestrale sarebbe arrivata in ritardo, per carenze nei controlli interni, a partire dal «tono dato dai vertici». Quel giorno il titolo ha perso il 7,8%."
+      },
+      {
+       "label": "Cosa dice la relazione",
+       "text": "Depositata il 9 dicembre, conferma che la SEC, il Dipartimento di Giustizia e quello del Commercio stanno indagando, anche sulle esportazioni e sulla condotta dell’amministratore delegato. Eppure il titolo è salito di circa il 2% after hours: sollievo che non fosse peggio."
+      }
+     ],
+     "take": "Anche i vostri clienti e la vostra banca vi giudicano dalle carte. Se in azienda una sola persona decide, firma e controlla tutto, aggiungete un secondo paio d’occhi questo mese.",
+     "image": {
+      "src": "meme_10-12-2026_it.png",
+      "alt": "Disegno fatto in casa in due riquadri. A sinistra, 4 dicembre, avviso di Nvidia alla SEC: Nvidia avvisa la SEC che la relazione trimestrale arriverà in ritardo; un chip verde preoccupato con la scritta NVIDIA, un calendario con il 4 cerchiato di rosso, un foglio bianco con la scritta RELAZIONE T3 e un punto interrogativo, e una freccia che scende con −7,8%, il calo del titolo quel giorno. A destra, 9 dicembre, cinque giorni dopo, relazione 10-Q di Nvidia via CNBC: relazione consegnata, tre agenzie americane la stanno leggendo; il chip sorride nervoso accanto a una relazione timbrata DEPOSITATA, tre lenti d’ingrandimento lo osservano, con le parole 3 indagini e +2%, il rialzo after hours."
+     }
+    },
+    {
+     "section": "Sicurezza",
+     "headline": "Claude scuote le serrature di domani",
+     "parts": [
+      {
+       "label": "Cosa è successo",
+       "text": "Il 30 novembre Anthropic ha pubblicato quattro articoli firmati da un modello Claude non ancora in commercio sui «reticoli», la matematica della nuova crittografia pensata per resistere ai computer quantistici. Uno descrive un attacco quantistico teorico contro una parte di essa."
+      },
+      {
+       "label": "La reazione",
+       "text": "Due giorni dopo la NSA ha chiesto ai sistemi di sicurezza nazionale americani di accelerare il passaggio alla crittografia resistente ai quanti. Amazon, Apple, Google, Microsoft, OpenAI e altri hanno pubblicato una dichiarazione comune nello stesso senso."
+      },
+      {
+       "label": "Niente panico",
+       "text": "Le agenzie americane parlano di una minaccia né «immediata» né «diffusa», e nessuna chiave in uso oggi è a rischio: l’attacco è irrealizzabile alle dimensioni reali."
+      }
+     ],
+     "take": "Non serve capire i reticoli. Vi serve una frase dal vostro fornitore informatico: quando passiamo alla crittografia post-quantistica, e quanto costa?"
+    },
+    {
+     "section": "Mercati",
+     "headline": "OpenAI avrebbe mancato un obiettivo",
+     "parts": [
+      {
+       "label": "La notizia",
+       "text": "Secondo il Wall Street Journal, che cita fonti vicine al dossier, OpenAI ha chiuso novembre a circa 50 miliardi di dollari di ricavi annualizzati, quasi il 20% sotto l’obiettivo interno. Motivi indicati: un debutto tiepido per GPT-6.2 e una raccolta di fondi ridotta da 30 a 20 miliardi."
+      },
+      {
+       "label": "Il mercato",
+       "text": "Il 4 dicembre il Nasdaq ha perso circa il 2,4%, soprattutto produttori di chip e noleggiatori di calcolo. Il titolo della rivale Anthropic invece ha chiuso in rialzo."
+      },
+      {
+       "label": "La sfumatura",
+       "text": "OpenAI non ha confermato, e 50 miliardi l’anno restano tantissimi. È un rallentamento, non un crollo."
+      }
+     ],
+     "take": "Anche il leader può fermarsi. Non legate la vostra azienda a un solo fornitore di IA: tenete istruzioni, file e dati in una forma che potete trasferire."
+    }
+   ],
+   "number": {
+    "value": "22,3 mld $",
+    "label": "di chip IA venduti da Broadcom in un trimestre",
+    "text": "In crescita del 245% in un anno, secondo i risultati pubblicati dall’azienda il 10 dicembre, che prevede 26 miliardi nel trimestre successivo. Mentre Nvidia sbrigava le sue carte, i chip che Broadcom progetta per Google e altri continuavano a vendersi."
+   },
+   "question": "La vostra azienda dipende da un solo fornitore di IA?",
+   "express": [
+    {
+     "headline": "Cognition, che crea l’agente di programmazione Devin, raccoglie oltre 3 miliardi a una valutazione di 78 miliardi, il triplo di maggio."
+    },
+    {
+     "headline": "Amazon lancia Ergo, il suo primo modello di IA a pesi aperti, pensato per il codice e gli agenti."
+    },
+    {
+     "headline": "Il New York Times fa causa all’unità IA di SpaceX: secondo il giornale, Grok è stato addestrato su milioni di suoi articoli."
+    },
+    {
+     "headline": "Brad Smith, presidente di Microsoft, dice che l’IA «ci sta sfuggendo di mano» e chiede al Congresso una legge sulla sicurezza entro metà 2027."
+    },
+    {
+     "headline": "Amazon ritira dal suo negozio la maggior parte dei giocattoli con chatbot IA e chiede ai venditori un’approvazione preventiva."
+    }
+   ],
+   "wtf": {
+    "headline": "Venduta: un’app, chat comprese",
+    "text": "Ricordate l’asta di Character.AI? C’è stata. Un acquirente chiamato Smirks and Pangs («Sorrisetti e Fitte», proprio così) si è aggiudicato l’app, e la cronologia delle chat va con lei, per 24,7 milioni di dollari secondo l’avviso del tribunale, o «oltre 32 milioni» secondo l’azienda. Disney ha pagato 20 milioni per una licenza. Gli account dei minori sono esclusi, e un giudice deve ancora approvare, ora il 14 e 15 dicembre."
+   },
+   "weather": [
+    {
+     "title": "I titoli dell’IA",
+     "text": "Temporale: è bastato un solo articolo su OpenAI per far crollare il Nasdaq per un giorno."
+    },
+    {
+     "title": "La crittografia",
+     "text": "Nuvoloso: nessun pericolo oggi, ma l’aggiornamento ormai è nella lista di tutti."
+    },
+    {
+     "title": "I chip IA oltre Nvidia",
+     "text": "Sereno: Broadcom vende, Amazon spinge i propri chip, chi compra ha scelta."
+    }
+   ],
+   "monday": [
+    "Chiedete al vostro fornitore informatico quando passate alla crittografia post-quantistica, e a che prezzo.",
+    "Elencate i vostri strumenti di IA e scegliete un fornitore di riserva per quello che usate di più.",
+    "Regali di Natale? Evitate i giocattoli con chatbot IA integrato per i bambini piccoli."
+   ],
+   "quiz": {
+    "q": "Quante agenzie americane indagano su Nvidia, secondo la sua stessa relazione?",
+    "options": [
+     "1",
+     "3",
+     "7"
+    ],
+    "explain": "3: la SEC, il Dipartimento di Giustizia e quello del Commercio, secondo la relazione depositata il 9 dicembre."
+   },
+   "signoff": "Buona settimana! Mathieu"
+  }
+ }
+}
